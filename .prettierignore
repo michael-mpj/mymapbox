@@ -1,0 +1,12 @@
+# Ignore artifacts:
+dist
+build
+node_modules
+
+# Ignore all HTML files:
+*.html
+
+# Ignore configuration files that should maintain their formatting:
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
